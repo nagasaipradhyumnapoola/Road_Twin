@@ -1,7 +1,8 @@
 # RoadTwin — SIH #95
 
-Turn a real Indian road into an editable, simulation-ready digital road model,
-without rebuilding the network by hand.
+RoadTwin is a Smart India Hackathon project for turning existing roads into editable digital models for traffic simulation. It is designed to help engineers test changes such as lane closures before applying them in the real world.
+
+This repository is a development kit with working core modules, setup instructions and a proposed desktop workflow, rather than a finished application.
 
 ```
 address ─► confirm location ─► OSM baseline ─► visual AI evidence
